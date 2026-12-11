@@ -1,2 +1,3 @@
-src\test\features\addcart.feature:17
+src\test\features\addcart.feature:17:18
+src\test\features\login.feature:7:13
 src\test\features\registeruser.feature:6
