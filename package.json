@@ -1,0 +1,30 @@
+{
+  "name": "bbd_1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cross-env ENV=uat cucumber-js test",
+    "test:failed": "cucumber-js -p rerun reports/@rerun.txt"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.2.1",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.5.1",
+    "@types/xlsx": "^0.0.35",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "multiple-cucumber-html-reporter": "^4.3.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2",
+    "winston": "^3.19.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

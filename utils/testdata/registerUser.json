@@ -1,0 +1,14 @@
+{
+        "firstName" : "firstName",
+        "lastName": "lastName",
+        "address" : "addressstreet",
+        "city":"addresscity",
+        "state":"addressstate",
+        "zipcode":"addresszipCode",
+        "phno": "customerphoneNumber",
+        "ssn":"customerssn",
+
+        "username":"customerusername3",
+        "password":"customerpassword",
+        "re_password":"customerpassword"
+}
